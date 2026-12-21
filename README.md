@@ -4,7 +4,7 @@ Connect your Kubernetes cluster to d5s so authorized agents can read cluster res
 
 This repository contains release downloads and the release approval workflow. Satellite's runtime source is private.
 
-**Version 0.2.0 is available.** Download the public chart, container image, or [Linux binaries and checksums](https://github.com/d5s-tech/satellite-releases/releases/tag/satellite-v0.2.0). Registry sign-in is not required.
+**Version 0.2.1 is available.** Download the public chart, container image, or [Linux binaries and checksums](https://github.com/d5s-tech/satellite-releases/releases/tag/satellite-v0.2.1). Registry sign-in is not required.
 
 ## Connect your cluster
 
@@ -27,7 +27,7 @@ All four installation methods use the same versioned chart. After completing the
 ```sh
 helm upgrade --install d5s-satellite \
   oci://ghcr.io/d5s-tech/charts/d5s-satellite \
-  --version 0.2.0 \
+  --version 0.2.1 \
   --namespace d5s-satellite \
   --values satellite-values.yaml --atomic --wait
 ```
